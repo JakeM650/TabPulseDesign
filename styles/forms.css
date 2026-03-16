@@ -1,0 +1,96 @@
+.tp-label {
+  display: block;
+  font-size: var(--tp-font-size-label);
+  font-weight: 600;
+  color: var(--tp-color-success);
+  margin-bottom: var(--tp-spacing-1);
+  font-family: var(--tp-font-family);
+}
+
+.tp-input, .tp-select {
+  font-family: var(--tp-font-family);
+  font-size: var(--tp-font-size-base);
+  background: var(--tp-bg-input);
+  color: var(--tp-text-primary);
+  border: 1px solid var(--tp-border-input);
+  padding: 7px 8px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color var(--tp-transition-fast);
+}
+
+.tp-input:focus, .tp-select:focus {
+  outline: none;
+  border-color: var(--tp-color-success);
+}
+
+.tp-input:disabled, .tp-select:disabled {
+  background: #0d0d1a;
+  color: var(--tp-text-muted);
+  cursor: not-allowed;
+}
+
+/* Specific Sizes */
+.tp-input-number { width: 70px; }
+
+/* Checkboxes */
+.tp-check-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: var(--tp-spacing-2);
+  font-size: var(--tp-font-size-label);
+  font-family: var(--tp-font-family);
+}
+
+.tp-checkbox {
+  width: auto !important;
+  accent-color: var(--tp-color-success);
+}
+
+/* Toggle Switch */
+.tp-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.tp-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.tp-switch-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: var(--tp-bg-input);
+  border: 1px solid var(--tp-border-input);
+  transition: .2s;
+}
+
+.tp-switch-slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 3px;
+  bottom: 3px;
+  background-color: var(--tp-text-muted);
+  transition: .2s;
+}
+
+input:checked + .tp-switch-slider {
+  border-color: var(--tp-color-success);
+}
+
+input:checked + .tp-switch-slider:before {
+  transform: translateX(26px);
+  background-color: var(--tp-color-success);
+}
+
+input:focus + .tp-switch-slider {
+  box-shadow: 0 0 5px rgba(51, 204, 102, 0.3);
+}

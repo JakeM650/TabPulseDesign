@@ -1,0 +1,42 @@
+{
+  "name": "tabpulse",
+  "version": "1.0.0",
+  "description": "A high-performance, dark DOS-terminal aesthetic CSS design system.",
+  "main": "dist/types.js",
+  "types": "dist/types.d.ts",
+  "style": "dist/tabpulse.css",
+  "exports": {
+    ".": {
+      "types": "./dist/types.d.ts",
+      "default": "./dist/types.js"
+    },
+    "./css": "./dist/tabpulse.css",
+    "./css/min": "./dist/tabpulse.min.css"
+  },
+  "files": [
+    "dist",
+    "styles"
+  ],
+  "scripts": {
+    "build:css": "postcss styles/main.css -o dist/tabpulse.css && postcss styles/main.css -o dist/tabpulse.min.css --env production",
+    "build:ts": "tsc styles/types.ts --declaration --outDir dist",
+    "build": "npm run build:css && npm run build:ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "css",
+    "framework",
+    "terminal",
+    "design-system",
+    "dos"
+  ],
+  "author": "JakeM650",
+  "license": "CC-BY-NC-4.0",
+  "devDependencies": {
+    "cssnano": "^6.0.0",
+    "postcss": "^8.4.31",
+    "postcss-cli": "^10.1.0",
+    "postcss-import": "^15.1.0",
+    "typescript": "^5.0.0"
+  }
+}

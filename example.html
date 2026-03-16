@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TabPulse Showcase</title>
+    <link rel="stylesheet" href="dist/tabpulse.css">
+    <style>
+        .tab-content { display: none; padding-top: 30px; }
+        .tab-content.active { display: block; }
+        .demo-section { margin-bottom: 50px; border-bottom: 1px solid #222; padding-bottom: 30px; }
+        .demo-section-title {
+            color: var(--tp-color-success);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 25px;
+            border-left: 4px solid var(--tp-color-success);
+            padding-left: 15px;
+            font-size: 16px;
+        }
+        .grid-helper {
+            background: rgba(51, 204, 102, 0.05);
+            border: 1px dashed #444;
+            padding: 15px;
+            text-align: center;
+            font-size: 11px;
+            color: #888;
+        }
+        .hero-banner {
+            background: linear-gradient(180deg, var(--tp-bg-secondary) 0%, var(--tp-bg-primary) 100%);
+            border: 2px solid var(--tp-color-success);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(51, 204, 102, 0.1);
+        }
+        .hero-glitch-text {
+            font-size: 48px;
+            letter-spacing: 0.4em;
+            text-shadow: 3px 3px 0px rgba(51, 204, 102, 0.2);
+            margin-right: -0.4em;
+        }
+        .z-demo { width: 100px; height: 100px; border: 1px solid var(--tp-color-success); }
+    </style>
+</head>
+<body class="tp-container">
+
+    <!-- Toasts Demo Area -->
+    <div class="tp-toast-container">
+        <div class="tp-toast">
+            <div class="tp-text-xs"><span class="tp-text-success tp-font-bold">SYSTEM:</span> TabPulse initialized.</div>
+            <button class="tp-btn-close" onclick="this.parentElement.remove()">×</button>
+        </div>
+        <div class="tp-toast">
+            <div class="tp-text-xs"><span class="tp-text-warning tp-font-bold">NOTICE:</span> Kernel v1.0.4 is active.</div>
+            <button class="tp-btn-close" onclick="this.parentElement.remove()">×</button>
+        </div>
+    </div>
+
+    <!-- Modal Demo -->
+    <div id="modalDemo" class="tp-modal-backdrop tp-hidden">
+        <div class="tp-modal">
+            <div class="tp-modal-header">
+                <span class="tp-card-title">System Authorization</span>
+                <button class="tp-btn-close" onclick="toggleModal()">×</button>
+            </div>
+            <div class="tp-modal-body">
+                <p class="tp-text-sm tp-mb-3">This is a terminal-grade modal component. It uses a high-contrast backdrop to focus user attention on critical system decisions.</p>
+                <div class="tp-alert tp-alert-danger tp-text-xs">
+                    CRITICAL: This action will purge all local cache data.
+                </div>
+            </div>
+            <div class="tp-modal-footer">
+                <button class="tp-btn tp-btn-sm tp-btn-ghost" onclick="toggleModal()">Abort</button>
+                <button class="tp-btn tp-btn-sm tp-btn-danger" onclick="toggleModal()">Confirm_Purge</button>
+            </div>
+        </div>
+    </div>
+
+    <h1 class="tp-mb-4">TabPulse Showcase</h1>
+
+    <div class="tp-tabs tp-mb-4">
+        <div class="tp-tab-item active" data-tab="hero">Hero_Design</div>
+        <div class="tp-tab-item" data-tab="layout">Layout_Grid</div>
+        <div class="tp-tab-item" data-tab="elements">UI_Elements</div>
+        <div class="tp-tab-item" data-tab="data">Data_Terminal</div>
+        <div class="tp-tab-item" data-tab="advanced">Advanced_State</div>
+    </div>
+
+    <!-- TAB 1: HERO -->
+    <div id="hero" class="tab-content active">
+        <div class="tp-card hero-banner tp-p-5 tp-text-center tp-mb-4">
+            <div class="tp-text-xs tp-text-success tp-mb-3 tp-tracking-widest tp-uppercase">--- TABPULSE DESIGN SYSTEM ---</div>
+            <h1 class="hero-glitch-text tp-font-bold tp-mb-2">TABPULSE</h1>
+            <p class="tp-text-base tp-text-dimmed tp-text-center tp-mb-4 tp-mx-auto tp-tracking-wide" style="max-width: 400px;">
+                A SHARP, HIGH-CONTRAST DESIGN SYSTEM FOR TERMINAL-GRADE WEB APPLICATIONS.
+                STANDARDIZED FOR MONOSPACE LOVERS.
+            </p>
+            
+            <div class="tp-flex tp-justify-center tp-gap-3 tp-mb-5">
+                <button class="tp-btn tp-btn-lg tp-btn-success">GET_STARTED</button>
+                <button class="tp-btn tp-btn-lg tp-btn-outline tp-btn-outline-success">DOCUMENTATION</button>
+            </div>
+
+            <div class="tp-row-inline tp-justify-center">
+                <div class="tp-status tp-status-active tp-px-4 tp-text-xs">SYSTEM: OPTIMIZED</div>
+                <div class="tp-badge tp-badge-success">v1.0.4</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 2: LAYOUT -->
+    <div id="layout" class="tab-content">
+        <div class="demo-section">
+            <h2 class="demo-section-title">12-Column Grid Mesh</h2>
+            <div class="tp-grid tp-grid-cols-12 tp-gap-1 tp-mb-4">
+                <div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div><div class="tp-col-span-1 grid-helper">1</div>
+                <div class="tp-col-span-6 grid-helper">Span 6</div><div class="tp-col-span-6 grid-helper">Span 6</div>
+                <div class="tp-col-span-4 grid-helper">Span 4</div><div class="tp-col-span-4 grid-helper">Span 4</div><div class="tp-col-span-4 grid-helper">Span 4</div>
+                <div class="tp-col-span-3 grid-helper">Span 3</div><div class="tp-col-span-3 grid-helper">Span 3</div><div class="tp-col-span-3 grid-helper">Span 3</div><div class="tp-col-span-3 grid-helper">Span 3</div>
+                <div class="tp-col-span-8 grid-helper">Span 8</div><div class="tp-col-span-4 grid-helper">Span 4</div>
+                <div class="tp-col-span-12 grid-helper">Span 12 (Full Width)</div>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2 class="demo-section-title">Grid Gaps</h2>
+            <div class="tp-mb-3 tp-text-xs">GAP 1 (4px)</div>
+            <div class="tp-grid tp-grid-cols-4 tp-gap-1 tp-mb-4"><div class="grid-helper">A</div><div class="grid-helper">B</div><div class="grid-helper">C</div><div class="grid-helper">D</div></div>
+            <div class="tp-mb-3 tp-text-xs">GAP 4 (16px)</div>
+            <div class="tp-grid tp-grid-cols-4 tp-gap-4 tp-mb-4"><div class="grid-helper">A</div><div class="grid-helper">B</div><div class="grid-helper">C</div><div class="grid-helper">D</div></div>
+        </div>
+
+        <div class="demo-section">
+            <h2 class="demo-section-title">Positioning & Z-Index</h2>
+            <div class="tp-relative tp-bg-secondary tp-p-5" style="height: 150px;">
+                <div class="tp-absolute tp-z-10 z-demo tp-bg-primary tp-p-2" style="top: 10px; left: 10px;">Z-10</div>
+                <div class="tp-absolute tp-z-20 z-demo tp-bg-secondary tp-p-2" style="top: 30px; left: 30px; border-color: var(--tp-color-info);">Z-20</div>
+                <div class="tp-absolute tp-z-50 z-demo tp-bg-primary tp-p-2" style="top: 50px; left: 50px; border-color: var(--tp-color-warning);">Z-50</div>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2 class="demo-section-title">Navigation Components</h2>
+            <ul class="tp-breadcrumb tp-mb-4">
+                <li class="tp-breadcrumb-item"><a href="#">Root</a></li>
+                <li class="tp-breadcrumb-item"><a href="#">Subsystem</a></li>
+                <li class="tp-breadcrumb-item">Current_Node</li>
+            </ul>
+            <div class="tp-row tp-divider-dashed tp-mb-4"></div>
+            <div class="tp-row-inline tp-justify-between tp-bg-secondary tp-p-3">
+                <span>LEFT_ALIGN</span>
+                <div class="tp-flex tp-gap-2">
+                    <button class="tp-btn tp-btn-sm tp-btn-success">ACTION_A</button>
+                    <button class="tp-btn tp-btn-sm tp-btn-info">ACTION_B</button>
+                </div>
+                <span>RIGHT_ALIGN</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: UI ELEMENTS -->
+    <div id="elements" class="tab-content">
+        <div class="demo-section">
+            <h2 class="demo-section-title">Comprehensive Button Matrix</h2>
+            <div class="tp-grid tp-grid-cols-4 tp-gap-3 tp-mb-4">
+                <button class="tp-btn tp-btn-md tp-btn-success">Success</button>
+                <button class="tp-btn tp-btn-md tp-btn-warning">Warning</button>
+                <button class="tp-btn tp-btn-md tp-btn-danger">Danger</button>
+                <button class="tp-btn tp-btn-md tp-btn-info">Info</button>
+                
+                <button class="tp-btn tp-btn-md tp-btn-outline tp-btn-outline-success">Outline S</button>
+                <button class="tp-btn tp-btn-md tp-btn-outline tp-btn-outline-warning">Outline W</button>
+                <button class="tp-btn tp-btn-md tp-btn-outline tp-btn-outline-danger">Outline D</button>
+                <button class="tp-btn tp-btn-md tp-btn-outline tp-btn-outline-info">Outline I</button>
+
+                <button class="tp-btn tp-btn-md tp-btn-ghost tp-text-success">Ghost S</button>
+                <button class="tp-btn tp-btn-md tp-btn-ghost tp-text-warning">Ghost W</button>
+                <button class="tp-btn tp-btn-md tp-btn-ghost tp-text-danger">Ghost D</button>
+                <button class="tp-btn tp-btn-md tp-btn-ghost tp-text-info">Ghost I</button>
+
+                <button class="tp-btn tp-btn-sm tp-btn-success">Small</button>
+                <button class="tp-btn tp-btn-md tp-btn-success">Medium</button>
+                <button class="tp-btn tp-btn-lg tp-btn-success">Large</button>
+                <button class="tp-btn tp-btn-md tp-btn-success tp-btn-loading">Loading</button>
+            </div>
+            <div class="tp-flex tp-items-center tp-gap-2">
+                <button class="tp-btn tp-btn-md tp-btn-danger" disabled>Disabled Solid</button>
+                <button class="tp-btn tp-btn-md tp-btn-outline tp-btn-outline-danger" disabled>Disabled Outline</button>
+                <button class="tp-btn tp-btn-close">×</button>
+                <span class="tp-text-xs tp-text-muted">Special Close Button</span>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2 class="demo-section-title">Form & Controls Suite</h2>
+            <div class="tp-card tp-p-4">
+                <div class="tp-grid tp-grid-cols-2 tp-gap-4 tp-mb-4">
+                    <div>
+                        <label class="tp-label">Project Name</label>
+                        <input type="text" class="tp-input" placeholder="Enter ID...">
+                    </div>
+                    <div>
+                        <label class="tp-label">Access Level</label>
+                        <select class="tp-select"><option>Level 1</option><option>Level 2</option></select>
+                    </div>
+                </div>
+                <div class="tp-grid tp-grid-cols-2 tp-gap-4 tp-mb-4">
+                    <div>
+                        <label class="tp-label">Retry Limit</label>
+                        <input type="number" class="tp-input tp-input-number" value="5">
+                    </div>
+                    <div>
+                        <label class="tp-label">Auto-Select</label>
+                        <select class="tp-select tp-select-auto"><option>Option Alpha</option><option>Longer Option Beta</option></select>
+                    </div>
+                </div>
+                <div class="tp-input-group tp-mb-4">
+                    <span class="tp-input-group-text">ENDPOINT:</span>
+                    <input type="text" class="tp-input" value="127.0.0.1:9000">
+                    <button class="tp-btn tp-btn-sm tp-btn-info tp-input-group-btn">CONNECT</button>
+                </div>
+                <div class="tp-grid tp-grid-cols-2 tp-gap-2">
+                    <div class="tp-check-row">
+                        <input type="checkbox" class="tp-checkbox" id="chk1" checked>
+                        <label for="chk1" class="tp-check-label">Enable Telemetry</label>
+                    </div>
+                    <div class="tp-row-inline">
+                        <label class="tp-switch"><input type="checkbox" checked><span class="tp-switch-slider"></span></label>
+                        <span class="tp-text-sm">Stealth Mode</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 4: DATA -->
+    <div id="data" class="tab-content">
+        <div class="demo-section">
+            <h2 class="demo-section-title">Terminal & Logs</h2>
+            <div class="tp-terminal-box tp-mb-3" style="height: 250px;">
+                <div class="tp-terminal-line tp-terminal-prompt">ssh admin@tabpulse</div>
+                <div class="tp-terminal-line tp-text-muted">[14:02:01] AUTHENTICATING...</div>
+                <div class="tp-terminal-line tp-text-success">SUCCESS: SESSION_ESTABLISHED</div>
+                <div class="tp-terminal-line tp-text-dimmed">> fetching system logs...</div>
+                <div class="tp-terminal-line tp-text-warning">WARNING: Latency detected in node-02 (450ms)</div>
+                <div class="tp-terminal-line tp-animate-flash tp-text-danger">ALERT: UNAUTHORIZED ACCESS ATTEMPT AT 0x4F2</div>
+                <div class="tp-terminal-line tp-terminal-prompt">Awaiting instructions...</div>
+            </div>
+            <div class="tp-code-block tp-mb-3">
+                <code>{ "node": "alpha-7", "status": "active", "uptime": 86400 }</code>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2 class="demo-section-title">Structured System Data</h2>
+            <div class="tp-stats-bar tp-mb-4">
+                <div class="tp-stat-item"><div class="tp-stat-label">Nodes</div><div class="tp-stat-value">12</div></div>
+                <div class="tp-stat-item"><div class="tp-stat-label">RAM</div><div class="tp-stat-value tp-stat-value-warning">84%</div></div>
+                <div class="tp-stat-item"><div class="tp-stat-label">Tasks</div><div class="tp-stat-value">1,024</div></div>
+            </div>
+            <div class="tp-table-container tp-mb-4">
+                <table class="tp-table">
+                    <thead><tr><th>ID</th><th>User</th><th>Latency</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr><td>0x1</td><td>root</td><td class="tp-text-success">2ms</td><td><span class="tp-badge tp-badge-success">OK</span></td></tr>
+                        <tr><td>0x2</td><td>admin</td><td class="tp-text-warning">124ms</td><td><span class="tp-badge tp-badge-warning">LAG</span></td></tr>
+                        <tr><td>0x3</td><td>guest</td><td class="tp-text-danger">--</td><td><span class="tp-badge tp-badge-danger">FAIL</span></td></tr>
+                        <tr><td>0x4</td><td>system</td><td class="tp-text-dimmed">0ms</td><td><span class="tp-badge tp-badge-muted">IDLE</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <ul class="tp-pagination tp-justify-center">
+                <li class="tp-pagination-item disabled"><</li>
+                <li class="tp-pagination-item active">1</li>
+                <li class="tp-pagination-item">2</li>
+                <li class="tp-pagination-item">3</li>
+                <li class="tp-pagination-item">></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- TAB 5: ADVANCED -->
+    <div id="advanced" class="tab-content">
+        <div class="demo-section">
+            <h2 class="demo-section-title">Feedback & Progress</h2>
+            <div class="tp-grid tp-grid-cols-2 tp-gap-2 tp-mb-4">
+                <div class="tp-alert tp-alert-success">System updated to v1.0.4.</div>
+                <div class="tp-alert tp-alert-info">New security patch available.</div>
+                <div class="tp-alert tp-alert-warning">Unstable connection in Cluster-7.</div>
+                <div class="tp-alert tp-alert-danger">Kernel panic in subsystem 0x00.</div>
+            </div>
+            <div class="tp-card tp-p-4 tp-mb-4">
+                <div class="tp-text-xs tp-mb-1">SYNC STATUS (SUCCESS)</div>
+                <div class="tp-progress tp-mb-3"><div class="tp-progress-bar" style="width: 90%"></div></div>
+                <div class="tp-text-xs tp-mb-1">MIGRATION (WARNING)</div>
+                <div class="tp-progress tp-mb-3"><div class="tp-progress-bar tp-progress-bar-warning" style="width: 45%"></div></div>
+                <div class="tp-text-xs tp-mb-1">OVERWRITE (DANGER)</div>
+                <div class="tp-progress tp-mb-3"><div class="tp-progress-bar tp-progress-bar-danger" style="width: 98%"></div></div>
+                <div class="tp-text-xs tp-mb-1">RESUME (INFO)</div>
+                <div class="tp-progress"><div class="tp-progress-bar tp-progress-bar-info" style="width: 30%"></div></div>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2 class="demo-section-title">Typography & Detail</h2>
+            <div class="tp-card tp-p-4 tp-mb-4">
+                <div class="tp-text-xl tp-font-bold tp-mb-1">Text XL Bold (18px)</div>
+                <div class="tp-text-lg tp-font-semibold tp-mb-1">Text Large Semibold (15px)</div>
+                <div class="tp-text-base tp-mb-1">Text Base Regular (13px)</div>
+                <div class="tp-text-sm tp-text-dimmed tp-mb-1">Text Small Dimmed (11px)</div>
+                <div class="tp-text-xs tp-text-muted tp-mb-3">Text XS Muted (10px)</div>
+                <div class="tp-flex tp-items-center tp-gap-3">
+                    <span class="tp-text-sm">Press <span class="tp-kbd">CTRL</span> + <span class="tp-kbd">X</span></span>
+                    <a href="#" class="tp-link">Info_Link</a>
+                    <a href="#" class="tp-link tp-link-success">Success_Link</a>
+                </div>
+            </div>
+            <div class="tp-collapsible expanded tp-mb-2">
+                <div class="tp-collapsible-header"><span class="tp-chevron">▶</span> Configuration Details [OPEN]</div>
+                <div class="tp-collapsible-body tp-text-sm tp-text-dimmed">This content is toggleable via the header.</div>
+            </div>
+            <div class="tp-collapsible tp-mb-4">
+                <div class="tp-collapsible-header"><span class="tp-chevron">▶</span> Legacy Subsystems [CLOSED]</div>
+                <div class="tp-collapsible-body">Hidden content.</div>
+            </div>
+            <div class="tp-flex tp-items-center tp-gap-3 tp-mb-4">
+                <span class="tp-spinner"></span>
+                <span class="tp-text-xs tp-uppercase tp-tracking-widest">Compiling System Assets...</span>
+            </div>
+            <button class="tp-btn tp-btn-md tp-btn-info tp-w-full" onclick="toggleModal()">Launch_Security_Modal</button>
+        </div>
+    </div>
+
+    <footer class="tp-text-center tp-text-xs tp-text-muted tp-p-5 tp-mb-5">
+        (c) 2026 TabPulse Design System. Standardized by Jake.
+    </footer>
+
+    <script>
+        // Tab switching logic
+        document.querySelectorAll('.tp-tab-item').forEach(tab => {
+            tab.addEventListener('click', () => {
+                if(tab.classList.contains('disabled')) return;
+                document.querySelectorAll('.tp-tab-item').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById(tab.getAttribute('data-tab')).classList.add('active');
+            });
+        });
+
+        // Collapsible toggle
+        document.querySelectorAll('.tp-collapsible-header').forEach(header => {
+            header.addEventListener('click', () => {
+                header.parentElement.classList.toggle('expanded');
+            });
+        });
+
+        // Modal toggle
+        function toggleModal() {
+            document.getElementById('modalDemo').classList.toggle('tp-hidden');
+        }
+    </script>
+</body>
+</html>

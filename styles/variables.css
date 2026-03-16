@@ -1,0 +1,40 @@
+:root {
+  /* Colors */
+  --tp-bg-primary: #1a1a2e;
+  --tp-bg-secondary: #0f0f1e;
+  --tp-bg-input: #111122;
+  
+  --tp-color-success: #33cc66;
+  --tp-color-success-hover: #55ee88;
+  --tp-color-warning: #cc8800;
+  --tp-color-warning-hover: #554400;
+  --tp-color-danger: #cc4444;
+  --tp-color-danger-hover: #552222;
+  --tp-color-info: #4488cc;
+  --tp-color-info-hover: #2a3d66;
+  
+  --tp-text-primary: #d0d0d0;
+  --tp-text-dimmed: #777777;
+  --tp-text-muted: #666666;
+  
+  --tp-border-primary: #333333;
+  --tp-border-input: #444444;
+  
+  /* Typography */
+  --tp-font-family: 'Consolas', 'Courier New', monospace;
+  --tp-font-size-base: 13px;
+  --tp-font-size-h1: 15px;
+  --tp-font-size-label: 12px;
+  --tp-font-size-sm: 11px;
+  --tp-font-size-xs: 10px;
+  
+  /* Spacing */
+  --tp-spacing-1: 4px;
+  --tp-spacing-2: 8px;
+  --tp-spacing-3: 12px;
+  --tp-spacing-4: 16px;
+  --tp-spacing-5: 20px;
+  
+  /* Misc */
+  --tp-transition-fast: 0.15s ease-in-out;
+}

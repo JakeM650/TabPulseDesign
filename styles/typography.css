@@ -1,0 +1,62 @@
+/* Typography Utilities */
+.tp-font-mono { font-family: var(--tp-font-family); }
+
+/* Sizes */
+.tp-text-xs { font-size: var(--tp-font-size-xs); }
+.tp-text-sm { font-size: var(--tp-font-size-sm); }
+.tp-text-base { font-size: var(--tp-font-size-base); }
+.tp-text-lg { font-size: var(--tp-font-size-h1); }
+.tp-text-xl { font-size: 18px; }
+
+/* Weights */
+.tp-font-light { font-weight: 300; }
+.tp-font-normal { font-weight: 400; }
+.tp-font-medium { font-weight: 500; }
+.tp-font-semibold { font-weight: 600; }
+.tp-font-bold { font-weight: 700; }
+
+/* Letter Spacing */
+.tp-tracking-tight { letter-spacing: -0.025em; }
+.tp-tracking-normal { letter-spacing: 0em; }
+.tp-tracking-wide { letter-spacing: 0.025em; }
+.tp-tracking-wider { letter-spacing: 0.05em; }
+.tp-tracking-widest { letter-spacing: 0.1em; }
+
+/* Line Height */
+.tp-leading-none { line-height: 1; }
+.tp-leading-tight { line-height: 1.25; }
+.tp-leading-normal { line-height: 1.5; }
+.tp-leading-loose { line-height: 2; }
+
+/* Links */
+.tp-link {
+  color: var(--tp-color-info);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--tp-transition-fast), color var(--tp-transition-fast);
+  cursor: pointer;
+}
+
+.tp-link:hover {
+  color: var(--tp-color-info-hover);
+  border-bottom-color: var(--tp-color-info-hover);
+}
+
+.tp-link-success { color: var(--tp-color-success); }
+.tp-link-success:hover { color: var(--tp-color-success-hover); border-bottom-color: var(--tp-color-success-hover); }
+
+/* Text Colors */
+.tp-text-success { color: var(--tp-color-success) !important; }
+.tp-text-warning { color: var(--tp-color-warning) !important; } /* Medium Warning (Yellow/Orange) */
+.tp-text-danger { color: var(--tp-color-danger) !important; }  /* Alert/Error (Red) */
+.tp-text-info { color: var(--tp-color-info) !important; }
+.tp-text-primary { color: var(--tp-text-primary) !important; }
+.tp-text-dimmed { color: var(--tp-text-dimmed) !important; }
+.tp-text-muted { color: var(--tp-text-muted) !important; }
+
+/* Decoration */
+.tp-underline { text-decoration: underline; }
+.tp-no-underline { text-decoration: none; }
+.tp-uppercase { text-transform: uppercase; }
+.tp-lowercase { text-transform: lowercase; }
+.tp-capitalize { text-transform: capitalize; }

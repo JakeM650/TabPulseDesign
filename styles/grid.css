@@ -1,0 +1,48 @@
+.tp-container {
+  width: 100%;
+  max-width: 400px; /* Based on the 400px fixed width in the guide */
+  margin: 0 auto;
+  padding: var(--tp-spacing-3) var(--tp-spacing-4);
+  box-sizing: border-box;
+}
+
+.tp-grid {
+  display: grid;
+  gap: var(--tp-spacing-2);
+}
+
+.tp-grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.tp-grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tp-grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tp-grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tp-grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.tp-grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+
+/* Responsive grid example (simple mobile-first) */
+@media (min-width: 401px) {
+  .tp-container { max-width: 100%; }
+}
+
+/* Spacing Utilities */
+.tp-gap-1 { gap: var(--tp-spacing-1); }
+.tp-gap-2 { gap: var(--tp-spacing-2); }
+.tp-gap-3 { gap: var(--tp-spacing-3); }
+.tp-gap-4 { gap: var(--tp-spacing-4); }
+
+/* Column Spans */
+.tp-col-span-1 { grid-column: span 1 / span 1; }
+.tp-col-span-2 { grid-column: span 2 / span 2; }
+.tp-col-span-3 { grid-column: span 3 / span 3; }
+.tp-col-span-4 { grid-column: span 4 / span 4; }
+.tp-col-span-6 { grid-column: span 6 / span 6; }
+.tp-col-span-12 { grid-column: span 12 / span 12; }
+
+/* Flex Utilities */
+.tp-flex { display: flex; }
+.tp-flex-col { flex-direction: column; }
+.tp-flex-row { flex-direction: row; }
+.tp-items-center { align-items: center; }
+.tp-justify-between { justify-content: space-between; }
+.tp-justify-around { justify-content: space-around; }
+.tp-justify-center { justify-content: center; }
+.tp-flex-1 { flex: 1 1 0%; }
