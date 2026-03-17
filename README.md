@@ -1,6 +1,6 @@
 ![TabPulse Design System](./hero.png)
 
-> **View all elements:** Open [example.html](./example.html) in your browser to see a complete showcase of every component and utility.
+> **View all elements:** Open [index.html](./index.html) in your browser to see a complete showcase of every component and utility.
 
 [![License](https://img.shields.io/badge/license-CC--BY--NC--4.0-33cc66?style=flat-square)](./LICENSE)
 [![Style](https://img.shields.io/badge/style-Dark%20DOS-33cc66?style=flat-square)](#)
@@ -60,7 +60,7 @@ import './path/to/tabpulse/dist/tabpulse.css';
 The system is fully documented with practical examples:
 
 - **[Documentation](./GETTING_STARTED.md)**: A complete guide to every class, utility, and component.
-- **[Showcase](./example.html)**: Open this file in your browser to see every element in action.
+- **[Showcase](./index.html)**: Open this file in your browser to see every element in action.
 
 ---
 
